@@ -1,0 +1,83 @@
+/* Container */
+.dashboard-container {
+  margin: 50px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin-top: 60px;
+  margin-left: 290px;
+  margin-right: 160px;
+}
+
+/* Loading */
+.loading {
+  padding: 50px;
+  text-align: center;
+  font-size: 20px;
+  color: #555;
+}
+
+/* Hero Card */
+.company-hero {
+  text-align: center;
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.company-img {
+  height: 140px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.company-hero h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.company-hero p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Stats Row */
+.stats-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Stats Card */
+.stats-card {
+  flex: 1 1 200px;
+  background: #ffffff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Individual card colors */
+.stats-card.internships { background: #26a69a; }
+.stats-card.applications { background: #3f51b5; }
+.stats-card.accepted { background: #4caf50; }
+.stats-card.rejected { background: #e57373; }
+
+.stats-card h3 {
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.stats-card p {
+  font-size: 16px;
+  font-weight: 500;
+}

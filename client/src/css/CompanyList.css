@@ -1,0 +1,101 @@
+/* CompanyList.css */
+
+.company-page {
+  background-color: #f5f7fb;
+  min-height: 100vh;
+  padding: 30px 40px;
+}
+
+/* Title */
+.page-title {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Filter */
+.filter-box {
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+/* Cards grid */
+.company-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+/* Card */
+.company-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  transition: all 0.25s ease;
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+}
+
+.company-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Top section */
+.company-top {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.slogo {
+  width: 100px;
+  height: 80px;
+  object-fit: contain;
+  margin-right: 15px;
+}
+
+/* Text */
+.company-name {
+  font-weight: 600;
+  margin: 0;
+}
+
+.company-link {
+  font-size: 0.85rem;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.company-link:hover {
+  text-decoration: underline;
+}
+
+/* Info */
+.company-info {
+  font-size: 0.85rem;
+  color: #444;
+  margin: 5px 0;
+}
+
+.company-desc {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* Button */
+.view-btn {
+  margin-top: auto;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.view-btn:hover {
+  background: #1d4ed8;
+}

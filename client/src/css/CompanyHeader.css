@@ -1,0 +1,141 @@
+
+.n1 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 10px 30px;
+  transition: left 0.3s ease, width 0.3s ease;
+}
+
+/* When sidebar opens, shift header right */
+.n1.shifted {
+  left: 260px;
+  width: calc(100% - 260px);
+}
+
+/* Content layout */
+.content {
+  margin-top: 90px; /* below header */
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}
+
+/* When sidebar opens, shift main content right */
+.content.shifted {
+  margin-left: 260px;
+}
+
+
+/* Main Website Logo */
+.main-logo {
+  height: 65px;
+  object-fit: contain;
+}
+
+/* Horizontal Menu */
+ul.horizontal-menu {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+ul.horizontal-menu li a {
+  font-weight: 600;
+  font-size: 22px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #0f164c;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+ul.horizontal-menu li a:hover {
+  color: #1a237e;
+  text-decoration: underline;
+}
+
+/* Profile round image in header */
+.round-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #0f164c;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.round-btn:hover {
+  transform: scale(1.08);
+  opacity: 0.9;
+}
+
+/* Sidebar */
+#company_sidebar {
+  width: 260px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: -300px;
+  background-color: #0f164c;
+  color: white;
+  padding: 25px;
+  transition: left 0.3s ease;
+  z-index: 2000;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#company_sidebar.open {
+  left: 0;
+}
+
+#company_sidebar h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 22px;
+  font-weight: bold;
+  border-bottom: 2px solid skyblue;
+  padding-bottom: 10px;
+}
+
+/* Sidebar company image */
+.company_img {
+ border: 3px solid skyblue; border-radius: 100px; height: 100px; width: 100px; margin: 0 auto 20px; overflow: hidden; 
+}
+
+
+
+/* Sidebar menu links */
+a.menu-link, button.menu-link {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px 15px;
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  border: none;
+  background: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  text-align: left;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+a.menu-link:hover, button.menu-link:hover {
+  background: #1a237e;
+  padding-left: 18px;
+}
+
+/* Main content layout */
+.content {
+  margin-top: 40px; /* below header */
+  padding: 20px;
+  transition: margin-left 0.3s ease;
+}

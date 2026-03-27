@@ -1,0 +1,31 @@
+.admin-header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  margin-left: 280px;
+  background: #fff;
+  border-bottom: 2px solid #d2cece;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  transform: translateY(-5px);
+  color: #8d8d8d;
+}
+
+
+.logo-img {
+  height: 100px;
+  width: 170px;
+  margin-left: 4%;
+}
+
+.admin-header .tagline {
+  font-size: 14px;
+  color: #555;
+  font-style: italic;
+}
+.login{
+  color: #0f164c;
+  text-decoration: none;
+}

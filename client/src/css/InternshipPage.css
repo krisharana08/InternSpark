@@ -1,0 +1,31 @@
+.internship-container {
+  background-color: #f9fbfd;
+  border-radius: 10px;
+  padding: 25px;
+  margin-left: 17%;
+  margin-right: 10%; 
+}
+
+.filter-section select {
+  border: 1px solid #052554;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #052554;
+  color: white;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.btn-success {
+  background-color: #28a745 !important;
+}

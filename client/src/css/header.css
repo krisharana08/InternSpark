@@ -1,0 +1,97 @@
+#sidebar {
+      width: 20%;
+      background:#0f164c;
+      color:white;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      transition: left 0.3s;
+      padding: 20px;
+      margin-right: 30px;
+      
+    }
+    a{
+        color:white;
+        text-decoration: none;
+        font-size: 18px; 
+    }
+    #admin_img{
+        border: 2px solid skyblue;
+        border-radius: 100px;
+        height:100px;
+        width: 100px;
+        margin: 0 auto 20px
+    }
+    #aimg{
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    border-radius: 100px;        
+    }
+  .menu-link {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  border-bottom: 2px solid skyblue;  
+  transition: 0.3s;
+  text-decoration-line:none;
+}
+
+.menu-link:hover {
+  background: #1a237e;
+  padding-left: 15px;  
+}
+ #content{
+    margin-left: 320px;
+    margin-right: 20px;
+    margin-top: 40px;   
+    margin-bottom: 100px; 
+    width: 70%;
+ }
+ /* Container for the whole section */
+.contant {
+  margin-left: 30%;
+  width:70%;
+  margin-right: 50px;
+}
+
+/* Cards styling */
+.d1 {
+  background-color: #e6f0f9;
+  color: #0d2038;
+  margin-left: 55px;
+  margin-right: 30px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+  padding: 20px;
+  cursor: pointer;
+}
+
+/* Hover effect when card is active */
+.d1.hovered {
+  transform: scale(1.05);
+  background-color: #162447;
+  color: white;
+}
+/* Image inside each card */
+.di1 {
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+  border: 3px solid #0d203a;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+
+#table2 {
+  margin-left: 300px;
+  margin-top: 50px;
+  margin-right: 20px;
+}

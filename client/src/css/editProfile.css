@@ -1,0 +1,185 @@
+/* COMPANY PROFILE CONTAINER */
+.company-profile-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  color: #1a4bc7;
+  margin-bottom: 25px;
+}
+
+/* FORM LAYOUT */
+.profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* LABEL */
+label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* INPUT FIELDS */
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* LOGO / IMAGE ROW */
+/* IMAGE ROW */
+.profile-image-row{
+  display:flex;
+  gap:20px;
+  align-items:center;
+}
+
+/* PREVIEW CONTAINER */
+.preview-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* IMAGE PREVIEW BOX */
+.profile-image-preview{
+  width:150px;
+  height:150px;
+}
+
+/* IMAGE STYLE */
+.profile-image-preview img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:10px;
+  border:2px solid #1a4bc7;
+}
+.form-row .profile-image-row input[type="file"]{
+  padding:6px;
+  border:1px solid #ccc;
+  width: 100%;
+  border-radius:6px;
+  background:#fff;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.save-btn:hover {
+  background: #0056b3;
+}
+
+/* OTP POPUP OVERLAY */
+.otp-popup{
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.55);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:1000;
+}
+
+/* OTP BOX */
+.otp-box{
+  background: #ffffff;
+  padding:35px 40px;
+  border-radius:12px;
+  text-align:center;
+  width:320px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.2);
+  animation: popupFade 0.3s ease;
+}
+
+/* TITLE */
+.otp-box h3{
+  color:#1a4bc7;
+  margin-bottom:15px;
+}
+
+/* INPUT FIELD */
+.otp-box input{
+  padding:10px;
+  margin-top:10px;
+  width:100%;
+  border:1px solid #ccc;
+  border-radius:8px;
+  font-size:16px;
+  text-align:center;
+  letter-spacing:3px;
+}
+
+/* VERIFY BUTTON */
+.otp-box button{
+  margin-top:15px;
+  padding:10px 20px;
+  width:100%;
+  border:none;
+  background:#1a4bc7;
+  color:white;
+  font-size:16px;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+/* BUTTON HOVER */
+.otp-box button:hover{
+  background:#163aa0;
+}
+
+/* ANIMATION */
+@keyframes popupFade{
+  from{
+    transform:scale(0.8);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}

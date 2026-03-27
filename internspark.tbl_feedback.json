@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd75"
+  },
+  "name": "Krisha Rana",
+  "email": "Krisha123@gmail.com",
+  "subject": "About Internship",
+  "message": "I was searching for internship but I could not find an appropriate internship for myself. So I was a bit unsatisfied with that.",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd76"
+  },
+  "name": "Riya Sharma",
+  "email": "riyasharma@gmail.com",
+  "subject": "Website Interface",
+  "message": "The website interface is clean and easy to use, but it would be great if we could filter internships based on skills and location.",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd77"
+  },
+  "name": "Aarav Patel",
+  "email": "aaravpatel02@gmail.com",
+  "subject": "Internship Application Issue",
+  "message": "I tried to apply for an internship but my application was not submitting properly. Please look into this issue.",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd78"
+  },
+  "name": "Priya Mehta",
+  "email": "priyamehta07@gmail.com",
+  "subject": "Company Details Missing",
+  "message": "Some company profiles do not have complete details like address or contact information. Please update those.",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd79"
+  },
+  "name": "Rohan Desai",
+  "email": "rohandesai05@gmail.com",
+  "subject": "Positive Feedback",
+  "message": "The website really helped me get my first internship. Thank you for this platform!",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd7a"
+  },
+  "name": "Sneha Verma",
+  "email": "snehaverma@gmail.com",
+  "subject": "Resume Upload Problem",
+  "message": "While updating my profile, I couldn’t upload my resume. Please fix this feature as soon as possible.",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995fa751362c223dd81bd7b"
+  },
+  "name": "Ketin Rana",
+  "email": "ketin123@gmail.com",
+  "subject": "about the ui",
+  "message": "your website ui looks amazing",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69973487531848b380b50488"
+  },
+  "name": "Ananya Rana",
+  "email": "ananya123@gmail.com",
+  "subject": "About internship",
+  "message": "your website is really good\n",
+  "created_date": {
+    "$date": "2026-02-19T16:04:23.476Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69b30d231f7ead72b20a9818"
+  },
+  "name": "Suhana",
+  "email": "suhana7878@gmail.com",
+  "subject": "about internship apportunity",
+  "message": "i would like to talk about the internship apportunity its amazing.",
+  "created_date": {
+    "$date": "2026-03-12T18:59:47.378Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69babcb3bbd312eb1b4d0e19"
+  },
+  "name": "Jagruti",
+  "email": "jagruti31@gmail.com",
+  "subject": "About the Website",
+  "message": "This Website is very usefull for me to find the internship opportunities.",
+  "created_date": {
+    "$date": "2026-03-18T14:54:43.662Z"
+  }
+}]

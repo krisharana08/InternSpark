@@ -1,0 +1,215 @@
+[{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303eb"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6b"
+  },
+  "title": "Android Developer Intern",
+  "description": "Work with Google Android team to build and improve mobile applications.",
+  "stipend": 21000,
+  "duration": "6 Months",
+  "elegibility": "BCA / B.Tech",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303ec"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6b"
+  },
+  "title": "Backend Developer Intern",
+  "description": "Assist in building scalable backend services and APIs.",
+  "stipend": 20000,
+  "duration": "6 Months",
+  "elegibility": "CS / IT Students",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303ed"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6c"
+  },
+  "title": "UI/UX Design Intern",
+  "description": "Design user-friendly streaming interface features and prototypes.",
+  "stipend": 18000,
+  "duration": "4 Months",
+  "elegibility": "BCA / B.Des",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303ee"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6c"
+  },
+  "title": "Frontend Developer Intern",
+  "description": "Develop and optimize Netflix web interface components.",
+  "stipend": 19000,
+  "duration": "5 Months",
+  "elegibility": "BCA / B.Tech",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303ef"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6d"
+  },
+  "title": "Software Engineer Intern",
+  "description": "Assist in enterprise software development and testing projects.",
+  "stipend": 15000,
+  "duration": "6 Months",
+  "elegibility": "BCA / MCA",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "699f3bd6fd05af4e020303f0"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6d"
+  },
+  "title": "Data Analyst Intern",
+  "description": "Work with business analytics team to analyze company data.",
+  "stipend": 17000,
+  "duration": "5 Months",
+  "elegibility": "BCA / B.Sc IT",
+  "created_date": {
+    "$date": "2026-02-18T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a45dbb954aa60f9dd91775"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6f"
+  },
+  "title": "Web Devloper",
+  "description": "We like to hire web devloper.",
+  "stipend": 15000,
+  "duration": "9 Months",
+  "elegibility": "Any IT basics",
+  "created_date": {
+    "$date": "2026-03-01T15:39:39.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a463df0a60c7f29eef918f"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6f"
+  },
+  "title": "React Devloper",
+  "description": "We liked to hire new React Devloper for our new Project.",
+  "stipend": 10000,
+  "duration": "5 Months",
+  "elegibility": "BCA, B.Tech, MCA",
+  "created_date": {
+    "$date": "2026-03-01T16:05:51.439Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a464120a60c7f29eef9194"
+  },
+  "company": {
+    "$oid": "6995f7fe1362c223dd81bd6f"
+  },
+  "title": "Data Analytics",
+  "description": "We like to hire an Data Analytics for our company.",
+  "stipend": 18000,
+  "duration": "6 Months",
+  "elegibility": "BCA ,MCA ,B.sc It ,M.sc It",
+  "created_date": {
+    "$date": "2026-03-01T16:06:42.534Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69bfb878e076f46f89db2606"
+  },
+  "company": {
+    "$oid": "69bfa925e076f46f89db25a5"
+  },
+  "title": "Industry/ Manufacturing Engineering Intern",
+  "description": "Work on Factoray ,Animation and Production systems.",
+  "stipend": 15000,
+  "duration": "4 Months",
+  "elegibility": "Mechanical / Electrical Background",
+  "created_date": {
+    "$date": "2026-03-22T09:38:00.222Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69bfb8e3e076f46f89db260b"
+  },
+  "company": {
+    "$oid": "69bfa925e076f46f89db25a5"
+  },
+  "title": "Supply Chain Intern / Sales Intern",
+  "description": "Manage logisctic and Product supply , Analyze demans and inventory .",
+  "stipend": 9000,
+  "duration": "5 Months",
+  "elegibility": "BBA/ Bussiness",
+  "created_date": {
+    "$date": "2026-03-22T09:39:47.879Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69bfb92ee076f46f89db2610"
+  },
+  "company": {
+    "$oid": "69bfa925e076f46f89db25a5"
+  },
+  "title": "Embedded System Intern",
+  "description": "Assist in electric vehicle system testing and hardware integration.",
+  "stipend": 12500,
+  "duration": "3 Months",
+  "elegibility": "B.Tech Electronics",
+  "created_date": {
+    "$date": "2026-03-22T09:41:02.703Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69bfb971e076f46f89db2615"
+  },
+  "company": {
+    "$oid": "69bfa925e076f46f89db25a5"
+  },
+  "title": "Data Analytics",
+  "description": "We Want Data Analytics intern to analyze data perform eda and see outcomes and better desicion making.",
+  "stipend": 16000,
+  "duration": "6 Months",
+  "elegibility": "Computer Science",
+  "created_date": {
+    "$date": "2026-03-22T09:42:09.493Z"
+  },
+  "__v": 0
+}]

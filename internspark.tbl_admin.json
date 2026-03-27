@@ -1,0 +1,14 @@
+[{
+  "_id": {
+    "$oid": "6995f8a41362c223dd81bd72"
+  },
+  "admin_email": "feny18@gmail.com",
+  "admin_pwd": "$2b$10$OcncQ3hrgkzMkrus81D3nu3i4UYjCEGgYi7zTbsUTxmcNOSRnSjOm"
+},
+{
+  "_id": {
+    "$oid": "69bfa9a15b344269f80a5a73"
+  },
+  "admin_email": "krisha08@gmail.com",
+  "admin_pwd": "$2b$10$Tj6Tr7v7FLCX1VcDjrWWM.ibbSgHu13UtFZqQWzg37JFSh1TBXRPS"
+}]

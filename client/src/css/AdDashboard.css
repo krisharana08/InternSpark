@@ -1,0 +1,109 @@
+#content{
+margin-left:320px;
+padding:30px;
+background:#f4f7fc;
+min-height:100vh;
+}
+
+.dashboard-title{
+font-weight:700;
+color:#1e293b;
+}
+
+/* DASHBOARD CARDS */
+
+.dash-card{
+color:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+transition:0.3s;
+}
+
+.dash-card:hover{
+transform:translateY(-6px);
+}
+
+.card-icon{
+font-size:35px;
+margin-bottom:10px;
+}
+
+/* CARD COLORS */
+
+.card-blue{
+background:linear-gradient(135deg,#4e73df,#224abe);
+}
+
+.card-green{
+background:linear-gradient(135deg,#1cc88a,#13855c);
+}
+
+.card-yellow{
+background:linear-gradient(135deg,#f6c23e,#dda20a);
+}
+
+.card-red{
+background:linear-gradient(135deg,#e74a3b,#be2617);
+}
+
+
+/* CHART */
+
+.chart-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.chart-title{
+font-weight:600;
+margin-bottom:15px;
+}
+
+
+/* TABLE */
+
+.table-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.table-title{
+font-weight:600;
+margin-bottom:15px;
+}
+
+.table thead{
+background:#1e293b;
+color:white;
+}
+
+
+/* STATUS BADGES */
+
+.status{
+padding:5px 10px;
+border-radius:20px;
+font-size:13px;
+font-weight:600;
+}
+
+.status.pending{
+background:#ffeeba;
+color:#856404;
+}
+
+.status.accepted{
+background:#d4edda;
+color:#155724;
+}
+
+.status.rejected{
+background:#f8d7da;
+color:#721c24;
+}

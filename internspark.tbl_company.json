@@ -1,0 +1,143 @@
+[{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd69"
+  },
+  "c_name": "Microsoft",
+  "c_phone": "18001021100",
+  "c_email": "contact@microsoft.com",
+  "c_pwd": "$2b$10$wJjclVzrrSlXa1cVIIaCeekZA3MjGDbX3iKIqyj8vFfwhuc0fZTh.",
+  "c_website": "https://www.microsoft.com",
+  "c_address": "Redmond, Washington, USA",
+  "c_date": {
+    "$date": "1975-04-04T00:00:00.000Z"
+  },
+  "c_type": "Software",
+  "c_description": "Microsoft is an American multinational technology corporation that produces computer software, consumer electronics, personal computers, and related services.",
+  "c_logo": "uploads/Microsoft-Azure-logo-tumb.jpg",
+  "created_date": {
+    "$date": "2025-02-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd6a"
+  },
+  "c_name": "Meta",
+  "c_phone": "16505434836",
+  "c_email": "contact@meta.com",
+  "c_pwd": "$2b$10$tWTZq4/vXBiYKtyoXaDNheQa.8Ke0H.7AeXGtG7CcOfJkXlU.xcQ.",
+  "c_website": "https://www.meta.com",
+  "c_address": "Menlo Park, California, USA",
+  "c_date": {
+    "$date": "2004-02-04T00:00:00.000Z"
+  },
+  "c_type": "Marketing",
+  "c_description": "Meta Platforms is an American multinational technology conglomerate focused on social networking and advertising platforms.",
+  "c_logo": "uploads/meta-logo-sm.png",
+  "created_date": {
+    "$date": "2025-08-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd6b"
+  },
+  "c_name": "Google",
+  "c_phone": "16502530000",
+  "c_email": "contact@google.com",
+  "c_pwd": "$2b$10$L2oSscuRZSj1EclW4OeT1O.zafsLgh3OO78MVzqDOdCAWwMEG7/NS",
+  "c_website": "https://www.google.com",
+  "c_address": "Mountain View, California, USA",
+  "c_date": {
+    "$date": "1998-09-04T00:00:00.000Z"
+  },
+  "c_type": "Software",
+  "c_description": "Google is an American multinational technology company focusing on search engine technology, online advertising, cloud computing, and software development.",
+  "c_logo": "uploads/google_logo.png",
+  "created_date": {
+    "$date": "2026-02-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd6c"
+  },
+  "c_name": "Netflix",
+  "c_phone": "8665797172",
+  "c_email": "help@netflix.com",
+  "c_pwd": "$2b$10$3bHe2suyejcQhK08pG6qruXC80UETQNSG4dVeZy8CxGUZPqODwiDG",
+  "c_website": "https://www.netflix.com",
+  "c_address": "Los Gatos, California, USA",
+  "c_date": {
+    "$date": "1997-08-29T00:00:00.000Z"
+  },
+  "c_type": "Entertainment & Streaming",
+  "c_description": "Netflix is an American subscription streaming service and production company offering a wide variety of films, series, and documentaries.",
+  "c_logo": "uploads/Netflix-Logo.jpg",
+  "created_date": {
+    "$date": "2026-02-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd6d"
+  },
+  "c_name": "TCS",
+  "c_phone": "18002018100",
+  "c_email": "contact@tcs.com",
+  "c_pwd": "$2b$10$i6/3b.SPgWPmOnIfZULvcOZGkOoDiJx0mZ4IouMC5hCdOryN6DALq",
+  "c_website": "https://www.tcs.com",
+  "c_address": "Mumbai, Maharashtra, India",
+  "c_date": {
+    "$date": {
+      "$numberLong": "-55296000000"
+    }
+  },
+  "c_type": "IT Services",
+  "c_description": "Tata Consultancy Services is an Indian multinational information technology services and consulting company, part of the Tata Group.",
+  "c_logo": "uploads/TCS_logo.jpeg",
+  "created_date": {
+    "$date": "2025-09-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6995f7fe1362c223dd81bd6f"
+  },
+  "c_name": "Apple",
+  "c_phone": "14089961000",
+  "c_email": "apple123@gmail.com",
+  "c_pwd": "$2b$10$3rxoKC1hW1c7igrAw3IWdOh7yJLquqOtmKIK96F4keaZv0zaJZaS6",
+  "c_website": "https://www.apple.com",
+  "c_address": "Cupertino, California, USA",
+  "c_date": {
+    "$date": "1974-04-29T00:00:00.000Z"
+  },
+  "c_type": "Manufacturing",
+  "c_description": "Apple Inc. is an American multinational technology company best known for its consumer electronics, software.",
+  "c_logo": "uploads/1764397158356-apple_logo.png",
+  "created_date": {
+    "$date": "2025-12-10T11:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69bfa925e076f46f89db25a5"
+  },
+  "c_name": "Tesla",
+  "c_phone": "8777983752",
+  "c_email": "teslacars17@gmail.com",
+  "c_pwd": "$2b$10$IY9Qf1axslaf.m1KsgxTXudpmzqWXecXakxmImQxWUGUFGr6QLhki",
+  "c_website": "https://www.tesla.com",
+  "c_address": "Tesla Road, Austin, Texas 78725, USA",
+  "c_date": {
+    "$date": "2003-07-01T00:00:00.000Z"
+  },
+  "c_type": "Manufacturing",
+  "c_description": "Tesla, Inc. is an American multinational automotive and clean energy company. Headquartered in Austin, Texas, it designs, manufactures.",
+  "c_logo": "uploads/1774168357577-Tesla-logo-500x281-1.jpg",
+  "created_date": {
+    "$date": "2026-03-22T08:32:37.778Z"
+  },
+  "__v": 0
+}]

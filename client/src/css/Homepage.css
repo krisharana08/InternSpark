@@ -1,0 +1,182 @@
+.hp-wrapper {
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f6fb;
+}
+
+/* HERO */
+.hp-hero {
+  position: relative;
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #415a77);
+}
+
+.hp-hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("../images/hm.jpg") center/cover no-repeat;
+  opacity: 0.25;
+}
+
+.hp-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hp-hero h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hp-hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.hp-btn {
+  padding: 12px 28px;
+  background: #ff4d6d;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hp-btn:hover {
+  background: #ff758f;
+}
+
+/* STATS */
+.hp-stats {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hp-stats-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.hp-card {
+  background: white;
+  padding: 25px;
+  width: 200px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.hp-card:hover {
+  transform: translateY(-8px);
+  background: #0d2038;
+  color: white;
+}
+
+.hp-icon {
+  font-size: 35px;
+  color: #ff4d6d;
+  margin-bottom: 10px;
+}
+
+/* COMPANIES */
+.hp-companies {
+  padding: 60px 20px;
+  text-align: center;
+  background: white;
+}
+
+.hp-company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hp-company-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.hp-company-card:hover {
+  transform: translateY(-6px);
+}
+
+.hp-company-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.hp-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  background: #0d2038;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.hp-link:hover {
+  background: #ff4d6d;
+}
+
+/* ABOUT */
+.hp-about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hp-about p {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+/* CHOOSE */
+.hp-choose {
+  padding: 60px 20px;
+  background: white;
+  text-align: center;
+}
+
+.hp-choose-grid {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.hp-choose-card {
+  width: 250px;
+  padding: 25px;
+  border-radius: 12px;
+  background: #f8fafc;
+  transition: 0.3s;
+}
+
+.hp-choose-card:hover {
+  background: #0d2038;
+  color: white;
+  transform: translateY(-6px);
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .hp-company-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,72 @@
+.application-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.application-title {
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #0b3d91;
+}
+
+.table-container {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.table thead {
+  background-color: #0b3d91;
+  color: white;
+}
+
+.table th,
+.table td {
+  text-align: center;
+  padding: 12px;
+  border: 1px solid #dee2e6;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f2f6ff;
+}
+
+.table tbody tr:hover {
+  background-color: #eaf0ff;
+  transition: 0.2s;
+}
+
+.status-pending {
+  color: #d39e00;
+  font-weight: 600;
+}
+
+.status-approved {
+  color: #198754;
+  font-weight: 600;
+}
+
+.status-rejected {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.resume-link {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.resume-link:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}

@@ -1,0 +1,170 @@
+[{
+  "_id": {
+    "$oid": "69a269ee459c1d40a07c9f62"
+  },
+  "internship": {
+    "$oid": "699f3bd6fd05af4e020303ec"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a989"
+  },
+  "resume_link": "uploads/1772251630686-fake_resume.pdf",
+  "status": "Pending",
+  "applied_date": {
+    "$date": "2026-02-28T04:07:10.720Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a4678887c3630e60594fa7"
+  },
+  "internship": {
+    "$oid": "69a464120a60c7f29eef9194"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a983"
+  },
+  "resume_link": "uploads/1772382088495-fake_resume.pdf",
+  "status": "Accepted",
+  "applied_date": {
+    "$date": "2026-03-01T16:21:28.570Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69a467b187c3630e60594fbb"
+  },
+  "internship": {
+    "$oid": "69a463df0a60c7f29eef918f"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a989"
+  },
+  "resume_link": "uploads/1772382129507-fake_resume.pdf",
+  "status": "Rejected",
+  "applied_date": {
+    "$date": "2026-01-08T16:22:09.538Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69afbe6f4570d342969c8d8e"
+  },
+  "internship": {
+    "$oid": "699f3bd6fd05af4e020303ec"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a984"
+  },
+  "resume_link": "uploads/1773125231560-fake_resume.pdf",
+  "status": "Rejected",
+  "applied_date": {
+    "$date": "2026-03-10T06:47:11.591Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69afbf0d4570d342969c8dbf"
+  },
+  "internship": {
+    "$oid": "69a45dbb954aa60f9dd91775"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a986"
+  },
+  "resume_link": "uploads/1773125389354-fake_resume.pdf",
+  "status": "Pending",
+  "applied_date": {
+    "$date": "2026-02-10T06:49:49.381Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69afbf2a4570d342969c8dcb"
+  },
+  "internship": {
+    "$oid": "699f3bd6fd05af4e020303f0"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a986"
+  },
+  "resume_link": "uploads/1773125418500-fake_resume.pdf",
+  "status": "Pending",
+  "applied_date": {
+    "$date": "2026-03-02T06:50:18.520Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69baceb0478fdbc7fde833cd"
+  },
+  "internship": {
+    "$oid": "699f3bd6fd05af4e020303f0"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a983"
+  },
+  "resume_link": "uploads/1773850288203-fake_resume.pdf",
+  "status": "Pending",
+  "applied_date": {
+    "$date": "2026-03-18T16:11:28.228Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c18fe53f3d58477f98f026"
+  },
+  "internship": {
+    "$oid": "69bfb878e076f46f89db2606"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a984"
+  },
+  "resume_link": "uploads/1774292965701-fake_resume.pdf",
+  "status": "Accepted",
+  "applied_date": {
+    "$date": "2026-03-23T19:09:25.769Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c192113f3d58477f98f05d"
+  },
+  "internship": {
+    "$oid": "69bfb8e3e076f46f89db260b"
+  },
+  "student": {
+    "$oid": "69a03cc28ff3157b80f4a983"
+  },
+  "resume_link": "uploads/1774293521486-fake_resume.pdf",
+  "status": "Pending",
+  "applied_date": {
+    "$date": "2026-03-23T19:18:41.535Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c21bd3bf5caa4b61f4c578"
+  },
+  "internship": {
+    "$oid": "69bfb878e076f46f89db2606"
+  },
+  "student": {
+    "$oid": "69c21b70bf5caa4b61f4c56b"
+  },
+  "resume_link": "uploads/1774328787195-fake_resume.pdf",
+  "status": "Rejected",
+  "applied_date": {
+    "$date": "2026-03-24T05:06:27.249Z"
+  },
+  "__v": 0
+}]

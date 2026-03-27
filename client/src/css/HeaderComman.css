@@ -1,0 +1,106 @@
+/* Whole Header */
+.header-container {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background-color: white;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Inner Layout */
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 90px;
+  width: 100%;
+}
+
+/* Logo Section */
+.logo-section {
+  flex: 1;
+  padding-left: 30px;
+}
+
+.logo-img {
+  width: 220px;
+  height: auto;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 60px;
+  flex: 2;
+  justify-content: center;
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #0f164c;
+  font-family: "Poppins", "Segoe UI", Roboto, sans-serif;
+  font-weight: 700;         /* Bolder for better readability */
+  font-size: 19px;          /* Increased size */
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 2px;
+  width: 0;
+  background-color: #0f164c;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: #0a2fa3;
+}
+
+
+/* Button Section */
+.btn-section {
+  background-color: #0f164c;
+  padding: 0 30px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  font-size:x-large;
+}
+
+.btn-section .btn {
+  background-color: #ffffff;
+  color: #0f164c;
+  font-weight: 600;
+  font-family: "Poppins", sans-serif;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 16px;
+  transition: 0.3s ease;
+}
+
+.btn-section .btn:hover {
+  background-color: #e6e6e6;
+}
+
+/* Remove horizontal page scroll if color section reaches edge */
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Optional: Add spacing below header for page content */
+main {
+  margin-top: 90px;
+}

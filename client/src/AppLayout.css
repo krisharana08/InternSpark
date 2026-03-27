@@ -1,0 +1,36 @@
+/* Apply only to Company layout */
+.company-layout {
+  display: flex;
+}
+
+/* Sidebar inside company layout only */
+.company-layout #sidebar {
+  width: 250px;
+  height: 100vh;
+  position: fixed;
+  left: -250px;
+  top: 0;
+  transition: left 0.3s;
+  z-index: 2000;
+  background-color: #0f164c;
+  color: white;
+  padding: 20px;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.company-layout #sidebar.open {
+  left: 0;
+}
+
+/* Content only in company layout */
+.company-layout .content {
+  margin-left: 0;
+  padding: 20px;
+  transition: margin-left 0.3s;
+  width: 100%;
+}
+
+/* Shift company content when sidebar open */
+.company-layout #sidebar.open + .content {
+  margin-left: 250px;
+}

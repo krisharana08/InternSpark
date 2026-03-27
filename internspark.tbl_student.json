@@ -1,0 +1,136 @@
+[{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a983"
+  },
+  "s_fullname": "Riya Sharma",
+  "s_email": "riyasharma@gmail.com",
+  "s_pwd": "$2b$10$PB2Y3H1A12QwbPLw/5MmGu2wnl250C0kFnMjyjap5wCiZSw3zVq4O",
+  "s_phone": "9876543200",
+  "s_address": "Delhigate ,surat",
+  "s_gender": "Female",
+  "s_dob": "2004-12-03",
+  "s_profileImage": "uploads/aastha.jpg",
+  "created_date": {
+    "$date": "2025-07-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a984"
+  },
+  "s_fullname": "Aarav Patel",
+  "s_email": "aaravpatel@gmail.com",
+  "s_pwd": "$2b$10$8BEVyC7IXSQFaxciafXneu0DiWOXB4LLAPE8UN15CxgtomG1k118q",
+  "s_phone": "9123456780",
+  "s_address": "Ahmedabad, Gujarat",
+  "s_gender": "Male",
+  "s_dob": "2001-08-04",
+  "s_profileImage": "uploads/IMG_4294.jpg",
+  "created_date": {
+    "$date": "2026-03-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a986"
+  },
+  "s_fullname": "Rahul Singh",
+  "s_email": "rahulsingh@gmail.com",
+  "s_pwd": "$2b$10$AAtKuvK96YwIEgIBaGkzxO1pIcY9LRsPI/lexvrFUz/xeOfpZdcsW",
+  "s_phone": "9876123456",
+  "s_address": "Bengaluru, Karnataka",
+  "s_gender": "Male",
+  "s_dob": "2002-12-05",
+  "s_profileImage": "uploads/IMG_4294.jpg",
+  "created_date": {
+    "$date": "2025-08-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a987"
+  },
+  "s_fullname": "Anushka Mehta",
+  "s_email": "anushka123@gmail.com",
+  "s_pwd": "$2b$10$V1E3iEvP7IWw5U9zb6kRF.N2mkAwbt.yWZWyZN36sS0OxSzzJDd2q",
+  "s_phone": "9765432109",
+  "s_address": "Pune, Maharashtra",
+  "s_gender": "Female",
+  "s_dob": "2001-09-18",
+  "s_profileImage": "uploads/anushka.jpeg",
+  "created_date": {
+    "$date": "2025-08-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a988"
+  },
+  "s_fullname": "Khushi Gavit",
+  "s_email": "khushi123@gmail.com",
+  "s_pwd": "$2b$10$Xes1kYW94O3tWX/PK.YmD.J0NBF9s4.Q2KUZ3HPrjFhkZb51i7n6q",
+  "s_phone": "05478553026",
+  "s_address": "Vesu ,Surat,Gujrat",
+  "s_gender": "Female",
+  "s_dob": "2006-03-08",
+  "s_profileImage": "uploads/1762533155355-photo1.jpg",
+  "created_date": {
+    "$date": "2025-05-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a03cc28ff3157b80f4a989"
+  },
+  "s_fullname": "Abhishek Sharma",
+  "s_email": "abhishek123@gmail.com",
+  "s_pwd": "$2b$10$tn9eulwtuq3cPLW5Snpy2.H7/h5UFmls1mpRx8gsV6X/XgYC4KwnC",
+  "s_phone": "7383699140",
+  "s_address": "Delhigate ,surat",
+  "s_gender": "Male",
+  "s_dob": {
+    "$date": "2005-11-04T00:00:00.000Z"
+  },
+  "s_profileImage": "uploads/1764359065603-WIN_20220827_12_27_50_Pro.jpg",
+  "created_date": {
+    "$date": "2025-05-10T08:50:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69af110d22ca307f8119bec5"
+  },
+  "s_fullname": "Ananya Rana",
+  "s_email": "ananya123@gmail.com",
+  "s_pwd": "$2b$10$hwGpIM.IzPskAZ81aA3nyurBIzkefUqekegmGkubXCDwR98p9RL16",
+  "s_phone": "9913876700",
+  "s_address": "Delhigate ,surat",
+  "s_gender": "Female",
+  "s_dob": {
+    "$date": "2007-09-27T00:00:00.000Z"
+  },
+  "s_profileImage": "uploads/1773080842586-1761669213098.jpg",
+  "created_date": {
+    "$date": "2026-03-09T18:27:25.066Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69c21b70bf5caa4b61f4c56b"
+  },
+  "s_fullname": "Krisha Rana",
+  "s_email": "ranakrishaj2006@gmail.com",
+  "s_pwd": "$2b$10$vmjb2ssrDeLz3Ao3ZKsUAuAlbIfm5e7lz8xYZUn45BmLp.B92VcAa",
+  "s_phone": "0991387670",
+  "s_address": "Delhigate ,surat",
+  "s_gender": "Female",
+  "s_dob": {
+    "$date": "2026-03-31T00:00:00.000Z"
+  },
+  "s_profileImage": "uploads/1774328585979-1761721456964.jpg",
+  "created_date": {
+    "$date": "2026-03-24T05:04:48.855Z"
+  },
+  "__v": 0
+}]
