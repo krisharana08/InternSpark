@@ -9,7 +9,7 @@ router.get("/", async (req, res) => {
   try {
     const internships = await Internship.find();
     res.json(internships);
-  } catch (error) {
+  } catch (error)  {
     res.status(500).json({ message: error.message });
   }
 });
