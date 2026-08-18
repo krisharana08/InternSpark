@@ -26,7 +26,7 @@ function ProfileEdit() {
       setCompany(res.data);
 
       if (res.data.c_logo) {
-        setPreview(`http://localhost:5001/${res.data.c_logo}`);
+        setPreview(`https://internspark-backend.onrender.com/${res.data.c_logo}`);
       }
 
     } catch (error) {

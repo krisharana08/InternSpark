@@ -38,7 +38,7 @@ const [newPassword, setNewPassword] = useState("");
       setStudent(data);
 
       if (data.s_profileImage) {
-        setPreview(`http://localhost:5001/${data.s_profileImage}`);
+        setPreview(`https://internspark-backend.onrender.com/${data.s_profileImage}`);
       }
     })
     .catch((err) => console.error("Fetch error:", err));
@@ -75,7 +75,7 @@ const [newPassword, setNewPassword] = useState("");
         s_profileImage: imagePath,
       }));
 
-      setPreview(`http://localhost:5001/${imagePath}`);
+      setPreview(`https://internspark-backend.onrender.com/${imagePath}`);
     } catch (err) {
       console.error("Image upload error:", err);
     }

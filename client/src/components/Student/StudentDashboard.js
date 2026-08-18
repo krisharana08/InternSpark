@@ -121,7 +121,7 @@ function StudentDashboard() {
 
                 {company && (
                   <img
-                    src={`http://localhost:5001/${company.c_logo}`}
+                    src={`https://internspark-backend.onrender.com/${company.c_logo}`}
                     alt=""
                     className="logo"
                   />

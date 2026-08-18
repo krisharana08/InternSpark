@@ -56,7 +56,7 @@ function StudentHeader() {
     if (!student?.s_profileImage)
       return "/images/default_user.png";
 
-    return `http://localhost:5001/${student.s_profileImage}`;
+    return `https://internspark-backend.onrender.com/${student.s_profileImage}`;
   };
 
   if (!student) {

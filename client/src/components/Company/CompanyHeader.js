@@ -55,7 +55,7 @@ function CompanyHeader() {
   =============================== */
   const getImagePath = (logoPath) => {
     if (!logoPath) return "/images/default_user.png";
-    return `http://localhost:5001/${logoPath}`;
+    return `https://internspark-backend.onrender.com/${logoPath}`;
   };
 
   if (!company) {

@@ -48,7 +48,7 @@ function StudentProfile() {
 
     try {
       const res = await axios.post(
-        "http://localhost:5001/api/upload/profile",
+        "https://internspark-backend.onrender.com/api/upload/profile",
         formData,
         { headers: { "Content-Type": "multipart/form-data" } }
       );
@@ -56,7 +56,7 @@ function StudentProfile() {
       setProfile({
         ...profile,
         profileImage: res.data.filePath,
-        imagePreview: `http://localhost:5001/${res.data.filePath}`,
+        imagePreview: `https://internspark-backend.onrender.com/${res.data.filePath}`,
       });
     } catch (err) {
       console.error("Image upload failed:", err);

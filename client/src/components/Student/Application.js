@@ -82,7 +82,7 @@ function Applications() {
 
               <td>
                 <a
-                  href={`http://localhost:5001/${app.resume_link}`}
+                  href={`https://internspark-backend.onrender.com/${app.resume_link}`}
                   target="_blank"
                   rel="noreferrer"
                   style={{color:"blue"}}

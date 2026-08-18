@@ -73,7 +73,7 @@ function CompanyList() {
                 <div className="d-flex align-items-center">
                   <div className="logo">
                     <img
-                      src={`http://localhost:5001/${company.c_logo}`}
+                      src={`https://internspark-backend.onrender.com/${company.c_logo}`}
                       alt={company.c_name}
                       className="slogo"
                     />

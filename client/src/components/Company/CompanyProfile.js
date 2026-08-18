@@ -56,7 +56,7 @@ function CompanyProfile() {
 
   const getLogoUrl = (path) => {
     if (!path) return "/images/default_user.png";
-    return `http://localhost:5001/${path}`;
+    return `https://internspark-backend.onrender.com/${path}`;
   };
 
   if (loading) return <div className="loading">Loading...</div>;

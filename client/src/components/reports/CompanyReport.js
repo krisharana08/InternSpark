@@ -121,7 +121,7 @@ const [types, setTypes] = useState([]);
               <td>
 
                 <img
-                  src={`http://localhost:5001/${company.c_logo}`}
+                  src={`https://internspark-backend.onrender.com/${company.c_logo}`}
                   width="70"
                   alt="logo"
                 />

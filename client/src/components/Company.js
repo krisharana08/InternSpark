@@ -51,7 +51,7 @@ function Company() {
               {/* Logo */}
               <div className="company-logo">
                 <img
-                  src={`http://localhost:5001/${c.c_logo}`}
+                  src={`https://internspark-backend.onrender.com/${c.c_logo}`}
                   alt={c.c_name}
                   onError={(e) => (e.target.src = "/fallback-logo.png")}
                 />
